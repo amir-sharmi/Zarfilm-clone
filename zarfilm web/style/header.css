@@ -1,0 +1,391 @@
+    @font-face {
+        font-family: jj;
+        src: url(../font/02.ttf);
+    }
+
+    body {
+        margin: 0;
+        padding: 0;
+        background: black;
+        color: #fff;
+        font-family: jj;
+        direction: rtl;
+    }
+html{
+    scroll-behavior:smooth ;
+}
+    #header {
+        /* height: 500px ; */
+        /* border: 2px solid red; */
+        display: flex;
+        flex-flow: row wrap;
+
+    }
+
+    #header>.sar {
+        width: 100%;
+        height: 90px;
+        display: flex;
+        justify-content: space-between;
+        flex-flow: row wrap;
+
+    }
+    #header>.sar>.top {
+        height: 90px;
+        width: 100%;
+        border-top: 4px solid #eb8307;
+        /* border-bottom: 1px solid #ccc; */
+        display: flex;
+        justify-content: space-between;
+        flex-flow: row wrap;
+        /* position: fixed; */
+        z-index: 500;
+        background-color:transparent
+    }
+
+    #header>.express {
+        height: 90px;
+        width: 100%;
+        border-top: 4px solid #eb8307;
+        border-bottom: 1px solid #ccc;
+        display: flex;
+        justify-content: space-between;
+        flex-flow: row wrap;
+        position: fixed;
+        top: 0;
+        z-index: 500;
+        background-color: rgba(20, 24, 33, .75);
+        transition: 0.3s;
+    }
+    
+
+    #header>.sar>.top>.rast {
+        width: 10%;
+        height: 100%;
+        display: flex;
+        flex-flow: row wrap;
+        justify-content: center;
+        align-items: center;
+        /* border: 1px solid red; */
+
+
+    }
+
+    #header>.sar>.top>.rast>.aks {
+        width: 110px;
+        height: 45px;
+
+        cursor: pointer;
+
+
+    }
+
+    #header>.sar>.top>.rast>.aks>img {
+        width: 100%;
+        height: 100%;
+    }
+
+    #header>.sar>.top>.vasat {
+        width: 60%;
+        height: 100%;
+        display: flex;
+        flex-flow: row wrap;
+        justify-content: right;
+        align-items: center;
+        /* border: 1px solid red; */
+    }
+
+    #header>.sar>.top>.vasat>.daste {
+        width: 100px;
+        height: 50px;
+        /* border: 2px solid blue; */
+
+        text-align: center;
+        line-height: 45px;
+        border-radius: 20px 20px;
+        cursor: pointer;
+        background-color: #000;
+        transition: 0.3s;
+
+    }
+
+    #header>.sar>.top>.vasat>.daste>ul {
+        position: absolute;
+        width: 40%;
+        height: 200px;
+        right: 15%;
+        top: 70px;
+        display: none;
+        background-color: rgba(20, 24, 33, .75);
+        z-index: 100;
+        transition: 0.3s;
+        border-radius: 20px;
+        padding: 0;
+	    margin: 0;
+	    list-style: none;
+
+    }
+
+    #header>.sar>.top>.vasat>.daste:hover>ul {
+        display: block;
+        transition: 0.4s;
+    }
+
+   #header>.sar>.top>.vasat>.daste>ul >li{
+	padding: right 50px;
+	width: 20%;
+    height: 32%;
+	border-left: 1px solid  #eb8307;
+    line-height: 80px;
+}
+
+#header>.sar>.top>.vasat>.daste>ul >li:hover{
+	background: rgb(0, 0, 0);
+    
+	
+}
+
+#header>.sar>.top>.vasat>.daste>ul >li>ul {
+	position: absolute;
+        width: 80%;
+        height: 100%;
+        right: 20%;
+        top:0px;
+        display: none;
+        z-index: 100;
+        transition: 0.3s;
+        border-radius: 20px;
+        padding: 0;
+	    margin: 0;
+	    list-style: none;
+        
+        
+
+}
+
+#header>.sar>.top>.vasat>.daste>ul >li>.film {
+	position: absolute;
+        width: 130%;
+        height: 100%;
+        right: 20.5%;
+        top:0px;
+        display: none;
+        z-index: 100;
+        transition: 0.3s;
+        border-top-left-radius: 20px;
+        border-bottom-left-radius: 20px;
+        padding: 0;
+	    margin: 0;
+	    list-style: none;
+        background-color: rgba(20, 24, 33, .75);
+        
+
+}
+
+#header>.sar>.top>.vasat>.daste>ul >li>.film>li{
+    width: 24%;
+    height: 24%;
+    line-height: 50px;
+    transition: 0.4s;
+    text-indent: -40px;
+    font-size: 13px;
+    border: none;
+
+}
+
+#header>.sar>.top>.vasat>.daste>ul >li>.film>li:hover{
+    transition: 0.4s;
+    color: #eb8307;
+    text-indent: -40px;
+}
+#header>.sar>.top>.vasat>.daste>ul >li:hover>ul{
+    display: flex;
+    flex-flow: row wrap;
+}
+#header>.sar>.top>.vasat>.daste>ul >li>ul>li{
+    width: 30%;
+    height: 24%;
+	border-right: 1px solid  #eb8307;
+    line-height: 50px;
+    transition: 0.4s;
+    text-indent: -30px;
+    font-size: 13px;
+}
+
+#header>.sar>.top>.vasat>.daste>ul >li>ul>li:hover{
+    color: #eb8307;
+    transition: 0.4s;
+    text-indent: -20px;
+}
+   
+
+    #header>.sar>.top>.vasat>.items {
+        width: 400px;
+        height: 50px;
+        /* border: 2px solid blue; */
+        display: flex;
+        flex-flow: row wrap;
+        justify-content: center;
+        align-items: center;
+        gap: 20px;
+
+
+    }
+
+    #header>.sar>.top>.vasat>.items>div {
+        color: #ccc;
+        cursor: pointer;
+    }
+
+    #header>.sar>.top>.vasat>.items>div:hover {
+        color: #fff;
+    }
+
+    #header>.sar>.top>.chap {
+        width: 20%;
+        height: 100%;
+        display: flex;
+        flex-flow: row wrap;
+        justify-content: center;
+        align-items: center;
+        /* border: 1px solid red; */
+        gap: 15px;
+
+    }
+
+    #header>.sar>.top>.chap>.search {
+        width: 40px;
+        height: 40px;
+        /* border: 1px solid red; */
+        border-radius: 10px;
+        background: #000;
+
+        cursor: pointer;
+
+    }
+
+    #header>.sar>.top>.chap>.mass {
+        width: 40px;
+        height: 40px;
+        /* border: 1px solid red; */
+        border-radius: 10px;
+        background: #000;
+
+        cursor: pointer;
+
+    }
+    #header>.sar>.top>.chap>.search>span,
+    #header>.sar>.top>.chap>.mass>span{
+        display: flex;
+        text-align: center;
+        justify-content: center;
+    }
+
+    #header>.sar>.top>.chap>.mass>.zir-menu {
+        width: 300px;
+        height: 60px;
+        /* border: 2px solid pink; */
+        position: relative;
+        top: 50px;
+        left: 270px;
+        background-color: rgba(20, 24, 33, .75);
+        border-radius: 30px;
+        opacity: 0;
+        visibility: hidden;
+        transition: 0.4s;
+        cursor: pointer;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    #header>.sar>.top>.chap>.mass:hover>.zir-menu {
+        opacity: 1;
+        visibility: visible;
+        transition: 0.5s;
+
+    }
+
+    #header>.sar>.top>.chap>.mass>.zir-menu>.matn {
+        height: 70%;
+        width: 90%;
+        background: #eb8307;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        border-radius: 10px;
+    }
+
+    #header>.sar>.top>.chap>.esm {
+        width: 120px;
+        height: 40px;
+        direction: ltr;
+
+        display: flex;
+        flex-flow: row wrap;
+        gap: 5px;
+        cursor: pointer;
+        background-color: transparent;
+    }
+
+    #header>.sar>.top>.chap>.esm>img {
+        width: 40%;
+        height: 100%;
+        border-radius: 10px;
+    }
+
+    #header>.sar>.top>.chap>.esm>h6 {
+        width: 40%;
+        font-size: 14px;
+        position: relative;
+        top: -25px;
+        left: 5px;
+    }
+
+    #header>.sar>.top>.vasat>#eshterak {
+        width: 80px;
+        height: 25px;
+        color: #eb8307;
+        border: 1px solid #eb8307;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        border-radius: 20px;
+        display: none;
+        cursor: pointer;
+
+    }
+
+    #header>.sar>.top>.chap>#dashb {
+        width: 80px;
+        height: 25px;
+        color: #fff;
+        border: 1px solid #fff;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        border-radius: 20px;
+        display: none;
+        cursor: pointer;
+    }
+
+    /* risponsive */
+
+    @media screen and (max-width:1000px) {
+        #header>.sar>.top>.chap>.esm,
+        #header>.sar>.top>.vasat>.daste,
+        #header>.sar>.top>.vasat>.items,
+        #header>.sar>.top>.rast>.aks>img{
+            display: none;
+        } 
+        #header>.sar>.top>.chap>#dashb,
+        #header>.sar>.top>.vasat>#eshterak {
+            display: flex;
+        }
+        #header>.sar>.top>.chap{
+            width: 40%;
+        }
+         #header>.sar>.top>.vasat{
+            width: 20%;
+        }
+    }

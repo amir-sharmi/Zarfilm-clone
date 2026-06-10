@@ -1,0 +1,948 @@
+#content{
+    height: 1000px;
+    /* border: 2px solid red; */
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: center;
+    
+}
+#content>.bottom {
+        height: 600px;
+        width: 100%;
+        /* border: 2px solid rgb(63, 255, 79); */
+        position: relative;
+        top:-80px;
+        display: flex;
+        flex-flow: row nowrap;
+        align-items: center;
+        direction: ltr;
+        border-radius: 20px;
+        background: rgba(79, 86, 84, 0.05);
+
+    }
+
+    #content>.bottom>.back {
+        width: 70%;
+        height: 100%;
+        overflow: hidden;
+
+
+
+    }
+
+    #content>.bottom>.back>.aks {
+        width: 600%;
+        height: 95%;
+        filter: brightness(1.0);
+        background-color: #000;
+        filter: brightness(0.4);
+       background-size: cover;
+
+
+    }
+
+    #content>.bottom>.back>.aks>.fotos {
+        width: 16.666%;
+        height: 100%;
+        float: left;
+        /* display: none; */
+        
+    }
+    #content>.bottom>.back>.aks>.piki{
+        
+        /* display: none; */
+    }
+    
+
+    #content>.bottom>.back>.aks>.fotos>img {
+        width: 100%;
+        height: 100%;
+    }
+
+    #content>.bottom>.back>#play {
+        border: 1px solid #fff;
+        width: 130px;
+        height: 130px;
+        border-radius: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        position: absolute;
+        top: 38%;
+        right: 53%;
+        cursor: pointer;
+        background: transparent;
+        transition: 0.4s;
+
+    }
+
+    #content>.bottom>.back>#play:hover {
+        transition: 0.4s;
+        transform: scale(1.2);
+
+    }
+
+    #content>.bottom>.back>#play>#play1 {
+        border: 1px solid #fff;
+        width: 105px;
+        height: 105px;
+        border-radius: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    #content>.bottom>.back>#play>#play1>#play2 {
+        border: 1px solid #fff;
+        width: 87px;
+        height: 87px;
+        border-radius: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background-color: hsla(0, 0%, 86%, .1);
+    }
+
+    #content>.bottom>.back>.font {
+        width: 420px;
+        height: 320px;
+        /* border: 1px solid #fff; */
+        position: absolute;
+        top: 20%;
+        left: 50px;
+        font-size: 50px;
+        line-height: 60px;
+        color: #fff;
+        filter: brightness(1.5);
+        font-weight: 100;
+        font-style: normal;
+    }
+
+
+    #content>.slider {
+        width: 50%;
+        height: 600px;
+        display: flex;
+        flex-flow: row wrap;
+        /* justify-content: center; */
+        align-items: center;
+        position: absolute;
+        top: 50px;
+        left: 700px;
+        background: transparent;
+
+    }
+
+    #content>.slider>.back {
+        width: 820px;
+        height: 100%;
+        overflow: hidden;
+        display: flex;
+    justify-content: center;
+    align-items: center;
+        gap: 20px;
+
+
+    }
+
+    #content>.slider>.back>.aks {
+        width: 1250px;
+        height: 350px;
+        filter: brightness(1.0);
+        /* background-color: #fff0f0; */
+        display: flex;
+        /* justify-content: center; */
+        align-items: center;
+        gap: 20px;
+        direction: ltr;
+        position: relative;
+        left: 320px;
+
+
+    }
+
+    #content>.slider>.back>.aks>.foto {
+        width: 180px;
+        height: 310px;
+        /* border: 1px solid red;   */
+        transition: 0.4s;
+        cursor: pointer;
+    }
+
+    #content>.slider>.back>.aks>.foto:hover {
+        transition: 0.4s;
+        transform: scale(1.1);
+        filter: brightness(0.5);
+    }
+
+    #content>.slider>.back>.aks>.foto>img {
+        width: 100%;
+        height: 100%;
+        border-radius: 20px;
+    }
+
+    #content>#hammenu{
+        width: 70%;
+        height: 600px;
+        background-color: #10151f ;
+        position: fixed;
+        right: -70%;
+        top: 0;
+        z-index: 5000;
+        transition: 0.4s;
+        display: flex;
+        justify-content: center;
+        flex-flow: row wrap;
+        overflow: scroll;
+        gap: 25px;
+        
+
+    }
+    #content>#hammenu>#topham{
+        width: 80%;
+        height: 100px;
+        /* border: 2px solid red; */
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+    }
+
+    #content>#hammenu>#topham>.aks{
+        width: 80%;
+        
+    }
+
+    #content>#hammenu>#topham>#iconham{
+        width: 15%;
+        /* border: 2px solid rgb(119, 0, 255); */
+        direction: ltr;
+        align-items: center;
+        cursor: pointer;
+    }
+
+    #content>#hammenu>#topham>#iconham>span>img{
+        border-radius:10px ;
+    }
+
+    #content>#hammenu>.link{
+        width: 95%;
+        height: 65px;
+        /* border: 2px solid red; */
+        display: flex;
+        flex-flow: row wrap;
+        align-items: center;
+        justify-content: center;
+        background-color: #279b2c;
+        border-radius: 20px;
+        cursor: pointer;
+    }
+    #content>#hammenu>.link:hover{
+        transition: 0.3s;
+        filter: brightness(0.6);
+    }
+
+    #content>#hammenu>.link>.box{
+        width: 30%;
+        /* border: 2px solid red; */
+        display: flex;
+        flex-flow: row nowrap;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        font-size: 18px;
+        
+    }
+
+     #content>#hammenu>.content{
+        width: 80%;
+        height: 380px;
+        /* border: 2px solid red; */
+        display: flex;
+        flex-flow: row wrap;
+        align-items: center;
+        justify-content: center;
+        background-color: #0f1317;
+        gap: 15px;
+        border-radius: 20px;
+        
+    }
+
+    #content>#hammenu>.content>.daste{
+        width: 100%;
+        height: 20%;
+        /* border: 2px solid red; */
+        display: flex;
+        flex-flow: row wrap;
+        align-items: center;
+        font-size: 30px;
+        cursor: pointer;
+    }
+
+     #content>#hammenu>.content>.daste>h4{
+        text-indent: 30px;
+     }
+
+     #content>#hammenu>.content>.zir-menu{
+        width: 90%;
+        height: 75%;
+        /* border: 2px solid red; */
+        display: flex;
+        flex-flow: row wrap;
+        align-items: center;
+        
+     }
+
+     #content>#hammenu>.content>.zir-menu>.items{
+        width: 100%;
+        height: 33%;
+        display: flex;
+        flex-flow: row wrap;
+        align-items: center;
+         cursor: pointer;
+     }
+
+     #content>#hammenu>.content>.zir-menu>.items>span{
+        width: 55px;
+        height: 55px;
+     }
+     #content>#hammenu>.content>.zir-menu>.items>span>img{
+        width: 100%;
+        height: 100%;
+     }
+
+     #content>#hammenu>.content>.zir-menu>.items>h6{
+        width: 200px;
+        font-size: 22px;
+        /* border: 2px solid rgb(68, 0, 255); */
+        text-indent: 15px;
+     }
+
+   #content>#hammenu>.content>.zir-menu>.items:hover,
+    #content>#hammenu>.content>.daste:hover{
+        transition: 0.3s;
+        filter: brightness(0.4);
+    }
+
+    #content>.vasat{
+        width: 95%;
+        height: 1200px;
+        /* border: 2px solid red; */
+    }
+
+    #content>.vasat>.top{
+        height: 60%;
+         /* border: 2px solid rgb(25, 0, 255); */
+    }
+
+    #content>.vasat>.top>.tamam{
+        height: 15%;
+        display: flex;
+        flex-flow: row nowrap;
+        align-items:center ;
+        /* border: 2px solid rgb(26, 255, 0); */
+        gap: 10px;
+    }
+
+    #content>.vasat>.top>.tamam>.icon{
+        width: 60px;
+        height: 60px;
+        display: flex;
+        flex-flow: row nowrap;
+        align-items:center ;
+        justify-content: center;
+        background-color: #f4a5461a;
+        border-radius: 100%;
+        margin-right: 15px; ;
+    }
+    #content>.vasat>.top>.tamam>.icon>img{
+        width: 65%;
+        height: 65%;
+    }
+
+    #content>.vasat>.top>.tamam>.matn{
+        width: 300px;
+        height:90%;
+        /* border: 2px solid rgb(0, 251, 25); */
+        display: flex;
+        flex-flow: row wrap;
+        position: relative;
+        top: 5px;
+        
+    }
+
+    #content>.vasat>.top>.tamam>.matn>h4{
+        /* height: 50%; */
+        font-size: 25px;
+        position: absolute;
+        top: -30px;
+        
+    }
+    
+    #content>.vasat>.top>.tamam>.matn>h6{
+        /* height: 50%; */
+        font-size: 14px;
+        position: relative;
+        top: 5px;
+    }
+    
+    #content>.vasat>.top>.tamam>.seryal{
+        width: 80%;
+        display: flex;
+        justify-content: end;
+        align-items: center;
+        
+    }
+    #content>.vasat>.top>.tamam>.seryal>h6{
+        text-indent: -20px;
+    }
+
+    #content>.vasat>.top>.tamam>.seryal>.chap{
+        width: 30px;
+        height: 30px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        
+    }
+
+     #content>.vasat>.top>.tamam>.seryal>.chap>span{
+        width: 20px;
+        height: 20px;
+        border: 1px solid #fff;
+        border-radius: 100%;
+        background-color: #f4a5461a;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+     }
+
+    #content>.vasat>.top>.tamam>.seryal>.chap>span>img{
+        width: 70%;
+        height: 70%;
+    }
+
+    #content>.vasat>.top>.aks{
+        height: 100%;
+        display: flex;
+        flex-flow: row wrap;
+        /* align-items: center; */
+        justify-content: space-between;
+        /* border: 2px solid #fff; */
+        gap: 10px;
+
+    }
+    #content>.vasat>.top>.aks>.pic{
+        /* border: 2px solid red; */
+        height: 47%;
+        width:calc(25% - 10px); 
+        display: flex;
+        flex-flow: row wrap;
+        align-items: center;
+        cursor: pointer;
+         transition: 0.3s;
+        /* justify-content: space-between; */
+    }
+
+    #content>.vasat>.top>.aks>.pic:hover{
+        transition: 0.3s;
+        filter: brightness(0.6);
+    }
+
+    #content>.vasat>.top>.aks>.pic>.foto{
+        height: 65%;
+        width: 100%;
+        display: flex;
+        flex-flow: row wrap;
+        align-items: center;
+        
+    }
+    #content>.vasat>.top>.aks>.pic>.foto>img{
+        width: 100%;
+        height: 100%;
+        border-radius: 10px;
+        
+    }
+
+    #content>.vasat>.top>.aks>.pic>.foto>.icons{
+        width: 100%;
+        height: 15%;
+        position: relative;
+        top: -225px;
+        display: flex;
+        flex-flow: row wrap;
+        align-items: center;
+        /* border: 2px solid rgb(0, 162, 255); */
+    }
+
+    #content>.vasat>.top>.aks>.pic>.foto>.icons>#cc{
+        width: 30px;
+        height: 30px;
+        /* border: 2px solid rgb(255, 255, 255); */
+        background-color: #1b1b1bb3 ;
+        border-radius: 100%;
+        display: flex;
+        flex-flow: row wrap;
+        align-items: center;
+        justify-content: center;
+        position: absolute;
+        right: 5px;
+        top: 10px;
+    }
+    #content>.vasat>.top>.aks>.pic>.foto>.icons>#cc>img{
+        width: 65%;
+        height: 65%;
+    }
+
+    #content>.vasat>.top>.aks>.pic>.foto>.icons>#play{
+        width: 30px;
+        height: 30px;
+        background-color: #1b1b1bb3 ;
+        border-radius: 100%;
+        display: flex;
+        flex-flow: row wrap;
+        align-items: center;
+        justify-content: center;
+        position: absolute;
+        left: 5px;
+        top: 10px;
+    }
+    #content>.vasat>.top>.aks>.pic>.foto>.icons>#play>img{
+        width: 65%;
+        height: 65%;
+        border-radius: 100%;
+    }
+
+    #content>.vasat>.top>.aks>.pic>.fasl{
+        width: 100%;
+        height: 10%;
+        /* border: 2px solid rgb(255, 255, 255); */
+        display: flex;
+        flex-flow: row wrap;
+        align-items: center;
+        justify-content: center;
+        position: relative;
+        top: -30px;
+    }
+
+    #content>.vasat>.top>.aks>.pic>.fasl>div{
+        width: 45%;
+        height: 100%;
+        background-color: #000;
+        display: flex;
+        flex-flow: row nowrap;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;  
+        border-radius: 10px;      
+    }
+
+    #content>.vasat>.top>.aks>.pic>.fasl>div>h4{
+        width: 58%;
+        height: 90%;
+        background-color: orange;
+        border-radius: 10px;     
+        display: flex;
+        flex-flow: row nowrap;
+        align-items: center;
+        justify-content: center;
+        font-size: 10px; 
+        
+    }
+
+    #content>.vasat>.top>.aks>.pic>.fasl>div>h5{
+        width: 30%;
+        font-size: 10px; 
+
+    }
+
+    #content>.vasat>.top>.aks>.pic>.matn{
+        height: 10%;
+        width: 100%;
+        display: flex;
+        flex-flow: row nowrap;
+        align-items: center;
+        justify-content: center;
+        /* border: 2px solid rgb(251, 0, 0); */
+        position: relative;
+        top: -30px;
+
+    }
+
+    #content>.vasat>.bottom{
+        height: 38%;
+         /* border: 2px solid rgb(25, 0, 255); */
+         position: relative;
+         top: 40px;
+    }
+
+    #content>.vasat>.bottom>.tamam{
+        height: 15%;
+        display: flex;
+        flex-flow: row nowrap;
+        align-items:center ;
+        /* border: 2px solid rgb(26, 255, 0); */
+        gap: 10px;
+    }
+
+    #content>.vasat>.bottom>.tamam>.icon{
+        width: 60px;
+        height: 60px;
+        display: flex;
+        flex-flow: row nowrap;
+        align-items:center ;
+        justify-content: center;
+        background-color: #f4a5461a;
+        border-radius: 100%;
+        margin-right: 15px; ;
+    }
+    #content>.vasat>.bottom>.tamam>.icon>img{
+        width: 65%;
+        height: 65%;
+    }
+
+    #content>.vasat>.bottom>.tamam>.matn{
+        width: 300px;
+        height:90%;
+        /* border: 2px solid rgb(0, 251, 25); */
+        display: flex;
+        flex-flow: row wrap;
+        position: relative;
+        top: 5px;
+        
+    }
+
+    #content>.vasat>.bottom>.tamam>.matn>h4{
+        /* height: 50%; */
+        font-size: 25px;
+        position: absolute;
+        top: -30px;
+        
+    }
+    
+    #content>.vasat>.bottom>.tamam>.matn>h6{
+        /* height: 50%; */
+        font-size: 14px;
+        position: relative;
+        top: 5px;
+    }
+    
+    #content>.vasat>.bottom>.tamam>.seryal{
+        width: 80%;
+        display: flex;
+        justify-content: end;
+        align-items: center;
+        
+    }
+    #content>.vasat>.bottom>.tamam>.seryal>h6{
+        text-indent: -20px;
+    }
+
+    #content>.vasat>.bottom>.tamam>.seryal>.chap{
+        width: 30px;
+        height: 30px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        
+    }
+
+     #content>.vasat>.bottom>.tamam>.seryal>.chap>span{
+        width: 20px;
+        height: 20px;
+        border: 1px solid #fff;
+        border-radius: 100%;
+        background-color: #f4a5461a;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+     }
+
+    #content>.vasat>.bottom>.tamam>.seryal>.chap>span>img{
+        width: 70%;
+        height: 70%;
+    }
+
+    #content>.vasat>.bottom>.aks{
+        height: 130%;
+        display: flex;
+        flex-flow: row wrap;
+        /* align-items: center; */
+        justify-content: space-between;
+        /* border: 2px solid #fff; */
+        gap: 10px;
+        position: relative;
+        top: 30px;
+
+    }
+    #content>.vasat>.bottom>.aks>.pic{
+        /* border: 2px solid red; */
+        height: 40%;
+        width:13.5% ; 
+        display: flex;
+        flex-flow: row wrap;
+        align-items: center;
+        cursor: pointer;
+         transition: 0.3s;
+        /* justify-content: space-between; */
+        
+    }
+
+    #content>.vasat>.bottom>.aks>.pic:hover{
+        transition: 0.3s;
+       
+        transform: scale(1.1);
+        border-radius: 10px;
+        border-bottom: none;
+    }
+
+    #content>.vasat>.bottom>.aks>.pic>.foto{
+        height: 90%;
+        width: 100%;
+        display: flex;
+        flex-flow: row wrap;
+        align-items: center;
+        
+    }
+
+    #content>.vasat>.bottom>.aks>.pic>.foto>.items{
+        width: 60px;
+        height: 30px;
+        border: 1px solid #fff;
+        background: rgba(255, 255, 255, 0.12);
+        position: relative;
+        top: -160px;
+        right: 70px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        border-radius: 10px;
+        overflow: hidden;
+        visibility: hidden;
+        transition: 0.2s;
+        font-size: 12px;
+        
+
+    }
+
+     #content>.vasat>.bottom>.aks>.pic:hover>.foto>.items{
+        overflow: visible;
+        visibility: visible;
+        transition: 0.3s;
+        filter: brightness(2.6);
+     }
+
+
+    #content>.vasat>.bottom>.aks>.pic>.foto>img{
+        width: 100%;
+        height: 100%;
+        border-radius: 10px;
+        
+    }
+    #content>.vasat>.bottom>.aks>.pic:hover>.foto>img{
+        border: 1px solid orange;
+         filter: brightness(0.6);
+    }
+
+    #content>.vasat>.bottom>.aks>.pic>.foto>.icons{
+        width: 100%;
+        height: 15%;
+        position: relative;
+        top: -220px;
+        display: flex;
+        flex-flow: row wrap;
+        align-items: center;
+        /* border: 2px solid rgb(0, 162, 255); */
+    }
+
+    #content>.vasat>.bottom>.aks>.pic>.foto>.icons>#cc{
+        width: 30px;
+        height: 30px;
+        background-color: #1b1b1bb3 ;
+        border-radius: 100%;
+        display: flex;
+        flex-flow: row wrap;
+        align-items: center;
+        justify-content: center;
+        position: absolute;
+        right: 5px;
+        top: 10px;
+    }
+    #content>.vasat>.bottom>.aks>.pic>.foto>.icons>#cc>img{
+        width: 65%;
+        height: 65%;
+    }
+
+    #content>.vasat>.bottom>.aks>.pic>.foto>.icons>#play{
+        width: 30px;
+        height: 30px;
+        background-color: #1b1b1bb3 ;
+        border-radius: 100%;
+        display: flex;
+        flex-flow: row wrap;
+        align-items: center;
+        justify-content: center;
+        position: absolute;
+        left: 5px;
+        top: 10px;
+    }
+    #content>.vasat>.bottom>.aks>.pic>.foto>.icons>#play>img{
+        width: 65%;
+        height: 65%;
+        border-radius: 100%;
+    }
+
+    #content>.vasat>.bottom>.aks>.pic>.matn{
+        width: 100%;
+        height: 10%;
+        display: flex;
+        flex-flow: row nowrap;
+        align-items: center;
+        justify-content: center;
+        position: relative;
+        top: 10px;  
+        font-size: 12px;
+        
+    }
+
+    #content>.vasat>.bottom>.aks>.pic>.nomre{
+        width: 100%;
+        height: 10%;
+        display: flex;
+        flex-flow: row nowrap;
+        align-items: center;
+        justify-content: center;
+        /* border: 2px solid rgb(255, 255, 255);  */
+        position: relative;
+        top: 10px; 
+    }
+
+    #content>.vasat>.bottom>.aks>.pic>.nomre>div{
+        width: 45%;
+        display: flex;
+        flex-flow: row nowrap;
+        align-items: center;
+        justify-content: center;
+    }
+
+    #content>.vasat>.bottom>.aks>.pic>.nomre>div>h4{
+        width: 50%;
+        color: orange;
+        
+    }
+
+    #content>.vasat>.bottom>.aks>.pic>.nomre>div>h5{
+        border-right: 1px solid #fff;
+        height: 20%;
+        text-indent: 5px;
+    }
+
+
+
+
+
+
+    /* risponsive */
+
+    @media screen and (max-width:1000px) {
+        #content>.bottom{
+            display: none;
+        }
+         #content>.slider{
+            width: 1000px;
+            height: 500px;
+            justify-content: center;
+            top: 10px;
+            left: 0;filter: none;
+            
+         }
+          #content>.slider>.back{
+            width: 1200px;
+            height: 400px;
+           
+        }
+
+         #content>.slider>.back>.aks{
+            gap: 100px;
+            left: 450px;
+            width: 1800px;          
+         }
+         #content>.slider>.back>.aks>.foto {
+            width: 220px;
+            height: 350px;
+        }
+          #content>.slider>.back>.aks>.foto:hover {
+            filter: none;
+        }
+
+        #content>.vasat{
+            position: relative;
+            top: 450px;
+
+        } 
+
+        
+
+        #content>.vasat>.top>.aks>.pic{
+        /* border: 2px solid red; */
+        height: 37%;
+        width: 48%; 
+        display: flex;
+        flex-flow: row wrap;
+        align-items: center;
+        justify-content: space-between;
+        
+        }
+        #content>.vasat>.top>.aks>.pic>.foto>.icons>#cc,
+        #content>.vasat>.top>.aks>.pic>.foto>.icons>#play{
+            top: 65px;
+        }
+
+        #content>.vasat>.top>.aks>.pic>.fasl{
+            top: -28px;
+            height: 20%;
+        }
+
+        #content>.vasat>.top>.aks>.pic>.matn{
+            top:-5px;
+        }
+        #content>.vasat>.bottom{
+            position: relative;
+            top: 550px;
+        }
+
+        #content>.vasat>.bottom>.aks{
+            overflow: hidden;
+            height: 550px;
+            gap: 53px;
+            position: relative;
+            justify-content: center;
+            top: 20px;
+        }
+
+        
+
+         #content>.vasat>.bottom>.aks>.pic{
+        /* border: 2px solid red; */
+        height: 180px;
+        width:22% ;
+        position: relative;
+        top: 10px;   
+    }
+
+    #content>.vasat>.bottom>.aks>.pic>.foto>.icons>#cc,
+    #content>.vasat>.bottom>.aks>.pic>.foto>.icons>#play{
+        top: 70px;
+    }
+
+    #content>.vasat>.bottom>.aks>.pic>.foto>.items{
+        top: -110px;
+    }
+
+    
+
+}
+
+    
